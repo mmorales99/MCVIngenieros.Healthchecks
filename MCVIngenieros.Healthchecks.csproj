@@ -11,9 +11,9 @@
     <Authors>mmorales99</Authors>
     <Company>MANUEL JUAN MORALES AMAT</Company>
     <Description>A READY-TO-USE HEALTHCHECK AID</Description>
-    <PackageProjectUrl>https://gitea.mcvingenieros.es/manuel</PackageProjectUrl>
+    <PackageProjectUrl>https://gitea.mcvingenieros.es/manuel/MCVIngenieros.Healthchecks</PackageProjectUrl>
     <PackageReadmeFile>README.md</PackageReadmeFile>
-    <RepositoryUrl>https://gitea.mcvingenieros.es/manuel</RepositoryUrl>
+    <RepositoryUrl>https://gitea.mcvingenieros.es/manuel/MCVIngenieros.Healthchecks</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <PackageTags>healthchecks;qa;easy;readytouse;tests</PackageTags>
     <PackageLicenseFile>LICENSE.md</PackageLicenseFile>
@@ -23,6 +23,10 @@
 	<IsPackable>true</IsPackable>
 	<GenerateDocumentationFile>False</GenerateDocumentationFile>
 	<SignAssembly>False</SignAssembly>
+	<PackageReleaseNotes>Adds a simple support for Healthchecks.
+Show a simple html if /api/health is checked with a briefing for tests results.
+Creating and customising tests behavior is easly customizable and isolatable from code.
+No need of explicit DI using DicoverHealthchecks.</PackageReleaseNotes>
   </PropertyGroup>
 
   <ItemGroup>
