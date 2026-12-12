@@ -30,7 +30,7 @@ No need of explicit DI using DicoverHealthchecks.</PackageReleaseNotes>
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Microsoft.AspNetCore.Mvc.Core" Version="2.3.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.Core" Version="2.3.15" />
   </ItemGroup>
 
   <ItemGroup>
